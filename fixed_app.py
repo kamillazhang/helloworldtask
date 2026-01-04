@@ -1,6 +1,6 @@
 def hello_world():
     message = "Hello, World!"
-    print(mesage)  # Ошибка!
+    print(message)  # Ошибка!
 
 def main():
     hello_world()
